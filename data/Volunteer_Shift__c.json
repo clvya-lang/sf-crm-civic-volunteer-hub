@@ -5,7 +5,7 @@
         "type": "Volunteer_Shift__c",
         "referenceId": "Volunteer_Shift__cRef1"
       },
-      "Name": "SHIFT-ATL-2026-01",
+      "Name": "SHIFT-CIV-2026-01",
       "Partner_Organization__c": "@Partner_Organization__cRef1",
       "Shift_Date__c": "2026-11-22",
       "Hours_Logged__c": 4.0,

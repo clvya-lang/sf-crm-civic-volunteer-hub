@@ -1,8 +1,8 @@
-# Hands On Atlanta Volunteer & Partner CRM
+# Civic Volunteer & Community Partner CRM
 
-[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/src/main/webapp/resources/img/deploy.png)](https://githubsfdeploy.herokuapp.com?owner=clvya-lang&repo=sf-crm-hands-on-atlanta)
+[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/src/main/webapp/resources/img/deploy.png)](https://githubsfdeploy.herokuapp.com?owner=clvya-lang&repo=sf-crm-civic-volunteer-hub)
 
-**Category:** Resume Portfolio (Hands On Atlanta)  
+**Category:** Industry Vertical (High-Volume Civic Volunteer Management)  
 **Salesforce API Version:** 68.0 (Winter '27)
 
 ## Overview
@@ -12,7 +12,7 @@ High-volume civic volunteerism CRM modeled to support 20,000+ volunteers and 150
 - **Custom Objects & Fields:**
 - **`Partner_Organization__c`** (Partner Organization): 3 custom fields
 - **`Volunteer_Shift__c`** (Volunteer Shift): 4 custom fields
-- **Lightning App & Tabs:** Custom Lightning App (`Hands On Atlanta Volunteer & Partner CRM`) with dedicated tabs and a Lightning Record Page (`FlexiPage`)
+- **Lightning App & Tabs:** Custom Lightning App (`Civic Volunteer & Community Partner CRM`) with dedicated tabs and a Lightning Record Page (`FlexiPage`)
 - **Apex Automation & Tests:** `VolunteerShiftTrigger`, `VolunteerShiftTriggerHandler`, and `VolunteerShiftTriggerTest` (Ensures Hours Logged is non-negative and prevents negative shift durations.)
 - **Record-Triggered Flow:** Automated after-save Flow on `Volunteer_Shift__c` (Tracks completed civic volunteer shifts for partner impact dashboards.)
 - **Synthetic Sample Data:** Relational JSON data tree in `data/sample-data-plan.json`
@@ -38,12 +38,12 @@ erDiagram
 
 ## Quick Deploy, Seed & Test in a Scratch Org
 ```bash
-git clone https://github.com/clvya-lang/sf-crm-hands-on-atlanta.git
-cd sf-crm-hands-on-atlanta
-sf org create scratch -f config/project-scratch-def.json -a sf-crm-hands-on-atlanta -d 14
-sf project deploy start -o sf-crm-hands-on-atlanta
-sf org assign permset -n sf_crm_hands_on_atlanta_Admin -o sf-crm-hands-on-atlanta
-sf data import tree -p data/sample-data-plan.json -o sf-crm-hands-on-atlanta
-sf apex run test -n VolunteerShiftTriggerTest -r human -o sf-crm-hands-on-atlanta
-sf org open -o sf-crm-hands-on-atlanta
+git clone https://github.com/clvya-lang/sf-crm-civic-volunteer-hub.git
+cd sf-crm-civic-volunteer-hub
+sf org create scratch -f config/project-scratch-def.json -a sf-crm-civic-volunteer-hub -d 14
+sf project deploy start -o sf-crm-civic-volunteer-hub
+sf org assign permset -n sf_crm_civic_volunteer_hub_Admin -o sf-crm-civic-volunteer-hub
+sf data import tree -p data/sample-data-plan.json -o sf-crm-civic-volunteer-hub
+sf apex run test -n VolunteerShiftTriggerTest -r human -o sf-crm-civic-volunteer-hub
+sf org open -o sf-crm-civic-volunteer-hub
 ```

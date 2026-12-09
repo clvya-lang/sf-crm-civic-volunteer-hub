@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "sf-crm-hands-on-atlanta",
+  "name": "sf-crm-civic-volunteer-hub",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"

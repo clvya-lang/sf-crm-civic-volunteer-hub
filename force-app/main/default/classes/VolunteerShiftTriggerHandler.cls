@@ -1,6 +1,6 @@
 /**
  * @description Handler class for VolunteerShiftTrigger
- * Enforces data quality and business rules for Hands On Atlanta Volunteer & Partner CRM.
+ * Enforces data quality and business rules for Civic Volunteer & Community Partner CRM.
  */
 public with sharing class VolunteerShiftTriggerHandler {
     public static void validateRecords(List<Volunteer_Shift__c> records) {

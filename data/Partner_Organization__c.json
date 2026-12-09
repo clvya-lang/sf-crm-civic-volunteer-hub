@@ -5,7 +5,7 @@
         "type": "Partner_Organization__c",
         "referenceId": "Partner_Organization__cRef1"
       },
-      "Name": "Atlanta Community Food Bank",
+      "Name": "Metro Community Food Bank",
       "Focus_Area__c": "Food Security",
       "Active_Partner__c": true,
       "Total_Volunteer_Slots__c": 250
