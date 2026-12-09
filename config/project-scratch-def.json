@@ -1,0 +1,12 @@
+{
+  "orgName": "Hands On Atlanta Volunteer & Partner CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

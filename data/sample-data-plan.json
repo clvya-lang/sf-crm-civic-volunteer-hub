@@ -1,0 +1,18 @@
+[
+  {
+    "sobject": "Partner_Organization__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Partner_Organization__c.json"
+    ]
+  },
+  {
+    "sobject": "Volunteer_Shift__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Volunteer_Shift__c.json"
+    ]
+  }
+]
